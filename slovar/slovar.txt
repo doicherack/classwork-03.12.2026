@@ -1,0 +1,10 @@
+apple яблоко
+book книга
+cat кот
+dog собака
+sun солнце
+water вода
+house дом
+car машина
+tree дерево
+friend друг
